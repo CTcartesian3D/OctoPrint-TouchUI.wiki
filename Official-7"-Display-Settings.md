@@ -1,0 +1,1 @@
+# Official 7" Display Settings
