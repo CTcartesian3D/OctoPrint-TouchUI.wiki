@@ -6,7 +6,7 @@ Issues encountered and how to resolve them...
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-### [Official 7" Display Setup](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/Official-7%22-Display-Settings)
+### [Official 7" Display Setup](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/Official-7%22-Display)
 
 ### [OctoPrint Setup](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/OctoPrint)
 
