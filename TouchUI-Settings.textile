@@ -2,6 +2,10 @@ Followed Paul's wiki which made setting up his plugin nice and easy!
 
 "Setup: Boot to Browser - OctoPi or Jessie Lite":https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(OctoPi-or-Jessie-Light)
 
+Enable Customization
+
+Change Font Size: x-large
+
 Encountered one issue, but I think this is due to using the official screen and nothing to do with the plugin... 
 
 Temperature-graph not displaying correctly...
@@ -42,4 +46,4 @@ height: 110%;
 height: 112%;
 }</code></pre>
 
-An easier solution will hopefully be found shortly...
+Must be an easier solution than this - will update this once I've figured it out...
