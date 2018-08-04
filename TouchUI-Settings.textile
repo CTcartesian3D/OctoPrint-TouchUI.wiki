@@ -42,6 +42,4 @@ height: 110%;
 height: 112%;
 }</code></pre>
 
-!https://www.dropbox.com/home/OctoPrint?preview=20180801_201716.jpg!
-
 An easier solution will hopefully be found shortly...
