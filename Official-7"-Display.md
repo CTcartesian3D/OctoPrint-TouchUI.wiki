@@ -15,4 +15,5 @@ framebuffer_aspect=-1
 Add these to the bottom of the file if they aren't already there...
 
 gpu_mem=128
+
 lcd_rotate=2 (only need this if your using an official style case)
