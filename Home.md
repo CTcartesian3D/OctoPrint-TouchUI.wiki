@@ -10,6 +10,6 @@ Issues encountered and how to resolve them...
 
 ### [OctoPrint Setup](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/OctoPrint)
 
-### [TouchUI Plugin](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/TouchUIPlugin)
+### [TouchUI Plugin](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/TouchUI)
 
-### [GPX Plugin](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/GPXPlugin)
+### [GPX Plugin](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/GPX)
