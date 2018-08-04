@@ -4,6 +4,6 @@
 
 ### [OctoPrint Setup](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/OctoPrint)
 
-### [TouchUI Plugin](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/TouchUI)
+### [TouchUI Plugin](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/TouchUI-Settings)
 
 ### [GPX Plugin](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/GPX)
