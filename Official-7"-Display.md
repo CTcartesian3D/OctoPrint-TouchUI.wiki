@@ -10,7 +10,7 @@ framebuffer_Width=1280
 
 framebuffer_height=720
 
-framebuffer_aspect=-1
+framebuffer_aspect=-1 (Thats = minus one)
 
 Add these to the bottom of the file if they aren't already there...
 
