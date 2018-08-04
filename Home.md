@@ -8,7 +8,7 @@ Issues encountered and how to resolve them...
 
 ### Official 7" Display Setup
 
-### OctoPrint Setup
+### [OctoPrint Setup](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/OctoPrint)
 
 ### TouchUI Plugin
 
