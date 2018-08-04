@@ -7,7 +7,9 @@ sudo nano /boot/Config.txt
 disable_overscan=1
 
 framebuffer_height=1280
+
 framebuffer_width=720
+
 framebuffer_aspect=-1
 
 Add these to the bottom of the file if they aren't already there...
