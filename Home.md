@@ -6,14 +6,10 @@ Issues encountered and how to resolve them...
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-### Official 7" Display Setup
+### [Official 7" Display Setup](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/Official7"Display)
 
 ### [OctoPrint Setup](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/OctoPrint)
 
-### TouchUI Plugin
+### [TouchUI Plugin](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/TouchUIPlugin)
 
-### GPX Plugin
-
-Followed the "Getting started with OctoPi" from the Download Page on OctoPrint.org
-
-[OctoPrint.org](https://octoprint.org/download/)
+### [GPX Plugin](https://github.com/CTcartesian3D/OctoPrint-TouchUI/wiki/GPXPlugin)
